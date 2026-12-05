@@ -1,5 +1,5 @@
 package zame
 
 main :: proc() {
-	drawwindow()
+	ui()
 }
